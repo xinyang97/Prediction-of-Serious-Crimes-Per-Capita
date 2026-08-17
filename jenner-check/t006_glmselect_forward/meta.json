@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_glmselect_forward",
+  "source_file": "Project2.sas",
+  "source_blob_sha": "264ffcdc408baa5169bcf02cbac70aeae3118777",
+  "source_commit": "50a44e19ffaa73a48c17f256faafae32197aa19f",
+  "notes": "The forward-selection PROC GLMSELECT model (lines 268-274 of Project2.sas), one of four selection methods (forward/backward/stepwise/lasso) the script compares. Run on a 16-row inline sample, feeding the same log2()-transformed predictors and region dummies the original's 'finaltraining' DATA step builds (lines 63-86). Data is synthetic county-level aggregate stats; no individual-level records."
+}

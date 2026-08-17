@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_loess_crimesper1000",
+  "source_file": "Project2.sas",
+  "source_blob_sha": "264ffcdc408baa5169bcf02cbac70aeae3118777",
+  "source_commit": "50a44e19ffaa73a48c17f256faafae32197aa19f",
+  "notes": "PROC LOESS model step (lines 60-62 of Project2.sas) run on a 16-row inline sample matching the TRAINING.csv column layout. This is the first of many PROC LOESS calls the script runs while exploring whether each predictor needs a log transform (crimesper1000 = area). Data is synthetic county-level aggregate stats; no individual-level records."
+}

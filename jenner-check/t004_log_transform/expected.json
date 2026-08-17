@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T22:47:00Z",
+  "_captured_run_id": "r_db179b0e4ad94be1a5ca486ae41348e5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA training",
+    "NOTE: Wrote training (16 rows, 34 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA holdout
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote holdout (4 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA holdout
+
+
+NOTE: Read 4 rows from holdout.
+NOTE: Wrote holdout (4 rows, 37 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA holdout
+
+
+NOTE: Read 4 rows from holdout.
+NOTE: Wrote holdout (4 rows, 44 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

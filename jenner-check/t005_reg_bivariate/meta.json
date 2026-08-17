@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_reg_bivariate",
+  "source_file": "Project2.sas",
+  "source_blob_sha": "264ffcdc408baa5169bcf02cbac70aeae3118777",
+  "source_commit": "50a44e19ffaa73a48c17f256faafae32197aa19f",
+  "notes": "The first bivariate PROC REG p-value screen from the 'best subset' section (lines 319-322 of Project2.sas): crimesper1000 = logarea, with the OUTPUT p=p1 statement. Run on a 16-row inline sample; logarea is computed the same way the original's transform step does it. Data is synthetic county-level aggregate stats; no individual-level records."
+}
