@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T22:47:00Z",
+  "_captured_run_id": "r_bb93205e5f644f8396477376027f6445",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA training",
+    "NOTE: Read 16 rows from DATALINES.",
+    "NOTE: PROC LOESS data=training",
+    "NOTE: Using Python wrapper for LOESS estimation"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

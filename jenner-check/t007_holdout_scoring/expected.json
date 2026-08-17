@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T22:47:00Z",
+  "_captured_run_id": "r_3e2ce96e5ee644e6b9258d402840699f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA holdout",
+    "NOTE: Wrote holdout (4 rows, 44 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

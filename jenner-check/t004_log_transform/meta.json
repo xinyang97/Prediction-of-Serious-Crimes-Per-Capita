@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_log_transform",
+  "source_file": "Project2.sas",
+  "source_blob_sha": "264ffcdc408baa5169bcf02cbac70aeae3118777",
+  "source_commit": "50a44e19ffaa73a48c17f256faafae32197aa19f",
+  "notes": "The log2() transform DATA step (lines 63-78 of Project2.sas) that produces the logged predictors used by every downstream model-selection PROC in the script, run on a 16-row inline sample. A PROC MEANS summary (a technique the original also uses, at lines 429-443) was appended so the bundle has observable listing output confirming the transforms landed correctly. Data is synthetic county-level aggregate stats; no individual-level records."
+}

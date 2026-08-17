@@ -1,0 +1,21 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: crimesper1000                                            
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        22.82563     22.82563      0.04    0.8384
+Error                  14      7406.31785    529.02270                    
+Corrected Total        15      7429.14348                                 
+
+Root MSE          23.00049    R-Square            0.0031
+Dependent Mean      55.34522    Adj R-Sq           -0.0681
+Coeff Var         41.55823
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  48.91766        31.47338      1.55    0.1424
+logarea           1   0.67205         3.23537      0.21    0.8384
+

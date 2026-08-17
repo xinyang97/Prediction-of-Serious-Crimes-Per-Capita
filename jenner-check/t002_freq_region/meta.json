@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_region",
+  "source_file": "Project2.sas",
+  "source_blob_sha": "264ffcdc408baa5169bcf02cbac70aeae3118777",
+  "source_commit": "50a44e19ffaa73a48c17f256faafae32197aa19f",
+  "notes": "PROC FREQ TABLES region step (line 43 of Project2.sas) run on a 16-row inline sample matching the TRAINING.csv column layout. Data is synthetic county-level aggregate stats shaped like the classic CDI dataset the project analyzes; no individual-level records. Produces a frequency table over the region variable, matching the original's use."
+}

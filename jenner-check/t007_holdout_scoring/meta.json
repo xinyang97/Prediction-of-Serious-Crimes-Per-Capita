@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_holdout_scoring",
+  "source_file": "Project2.sas",
+  "source_blob_sha": "264ffcdc408baa5169bcf02cbac70aeae3118777",
+  "source_commit": "50a44e19ffaa73a48c17f256faafae32197aa19f",
+  "notes": "The holdout-scoring step (lines 388-444 of Project2.sas): applies the hardcoded regression coefficients from the script's seven candidate models (prior/best/forward/backward/step/lasso/p) to a 4-row inline HOLDOUT sample, computes squared errors, and summarizes with PROC MEANS -- unchanged from the original's logic. Data is synthetic county-level aggregate stats; no individual-level records."
+}

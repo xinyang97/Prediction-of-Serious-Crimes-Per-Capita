@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-17T22:47:00Z",
+  "_captured_run_id": "r_f5ac0aac925b42fe894da34315e62b4c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

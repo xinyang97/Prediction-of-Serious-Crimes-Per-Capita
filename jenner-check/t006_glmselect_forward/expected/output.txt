@@ -1,0 +1,32 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: crimesper1000
+
+
+Number of Observations Used: 16
+
+  Class Level Information   
+
+   Class    Levels    Values
+--------  --------  --------
+  region         4   1 2 3 4
+
+                                               Forward Selection Summary                                               
+
+    Step    Action      Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)
+--------  --------  ----------  -----------------  --------  --------  --------  --------  --------  --------  --------
+       1   Entered  logpoverty                  1    0.2166    0.1607   98.3426   99.2657   99.8878   99.8878   98.3426
+       2   Entered    region 1                  2    0.4088    0.3179   95.8389   97.8389   98.1567   98.1567   95.8389
+
+         Parameter Estimates         
+
+Parameter    Estimate  Standard Error
+----------  ---------  --------------
+Intercept   -10.73271        27.85541
+logpoverty   20.23214         8.04940
+region 1    -29.02618        14.11943
+
+R-Square            0.4088    Adj R-Sq            0.3179
+
+

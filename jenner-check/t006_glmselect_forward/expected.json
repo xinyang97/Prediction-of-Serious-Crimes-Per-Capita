@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T22:47:00Z",
+  "_captured_run_id": "r_049daa2aa9364781a621685f285ee60b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA finaltraining",
+    "NOTE: PROC GLMSELECT data=finaltraining",
+    "NOTE: PROC GLMSELECT statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
